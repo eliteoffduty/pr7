@@ -138,5 +138,11 @@ namespace pr7
             s.Фотографирование();
             tb1.Text = s.ТекущееСостояние();
         }
+
+        private void b7_Click(object sender, RoutedEventArgs e)
+        {
+            Window1 window1 = new Window1();
+            window1.Show();
+        }
     }
 }
