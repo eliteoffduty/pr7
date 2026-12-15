@@ -28,3 +28,5 @@ C:\Users\dsaku\Desktop\Учеба\Подержка и тестирование �
 C:\Users\dsaku\Desktop\Учеба\Подержка и тестирование программных модулей\Практика 9\pr7\obj\Debug\pr7.Properties.Resources.resources
 C:\Users\dsaku\Desktop\Учеба\Подержка и тестирование программных модулей\Практика 9\pr7\obj\Debug\pr7.csproj.GenerateResource.cache
 C:\Users\dsaku\Desktop\Учеба\Подержка и тестирование программных модулей\Практика 9\pr7\obj\Debug\pr7.csproj.CoreCompileInputs.cache
+C:\Users\dsaku\Desktop\Учеба\Подержка и тестирование программных модулей\Практика 9\pr7\obj\Debug\Window1.g.cs
+C:\Users\dsaku\Desktop\Учеба\Подержка и тестирование программных модулей\Практика 9\pr7\obj\Debug\Window1.baml
